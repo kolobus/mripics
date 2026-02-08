@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta -->
+    <title>MRI.pics — View Medical Images Privately</title>
+    <meta name="description" content="Free online viewer for CT, MRI and X-ray images. Convert DICOM to PNG, JPEG or PDF. 100% private — files never leave your browser. No download needed.">
+    <meta name="keywords" content="MRI viewer, CT scan viewer, DICOM viewer, medical images, X-ray viewer, DICOM to PNG, DICOM to JPEG, DICOM to PDF, convert DICOM, open DCM file, hospital CD viewer, RadiAnt alternative, OsiriX alternative, view MRI on Mac, free, private, online">
+    <link rel="canonical" href="https://mri.pics">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- Open Graph (Facebook, Telegram, WhatsApp, LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mri.pics">
+    <meta property="og:title" content="MRI.pics — View Medical Images Privately">
+    <meta property="og:description" content="Free online viewer for CT, MRI & X-ray. Convert DICOM to PNG/JPEG/PDF. 100% private — no uploads.">
+    <meta property="og:image" content="https://mri.pics/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="MRI.pics">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MRI.pics — View Medical Images Privately">
+    <meta name="twitter:description" content="Free online viewer for CT, MRI & X-ray. Convert DICOM to PNG/JPEG/PDF. 100% private — no uploads.">
+    <meta name="twitter:image" content="https://mri.pics/og-image.png">
+
+    <!-- PWA / Mobile -->
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="apple-mobile-web-app-title" content="MRI.pics">
+    <meta name="application-name" content="MRI.pics">
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QBWF0LZ5W6"></script>
+    <script src="/gtag-init.js"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "MRI.pics",
+      "url": "https://mri.pics",
+      "description": "Free private medical image viewer for CT, MRI and X-ray scans. All processing happens in your browser — no uploads, no tracking.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires a modern web browser with WebGL support",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": ["DICOM viewing", "CT scan viewing", "MRI viewing", "X-ray viewing", "DICOM to PNG conversion", "DICOM to JPEG export", "DICOM to PDF export", "Hospital CD viewer", "Zero upload", "Client-side processing", "Privacy-first", "Works on Mac, Windows, Linux"]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+name = "mri-share"
+main = "src/worker.ts"
+compatibility_date = "2024-12-01"
+
+[vars]
+MAX_UPLOAD_BYTES = "2147483648"  # 2 GB
+PRESIGNED_PUT_TTL = "1800"       # 30 min
+PRESIGNED_GET_TTL = "900"        # 15 min
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "mri-studies"
+
+# Secrets (set in Cloudflare Dashboard):
+#   ALLOWED_ORIGINS, R2_BUCKET_NAME, TURNSTILE_SECRET
+#   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY
